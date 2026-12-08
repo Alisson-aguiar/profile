@@ -19,17 +19,17 @@ LinkedIn Portfolio Profile Views GitHub followers
 
 🛠️ Tech Stack
 <div align="start">
-Front-end
+
 <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,bootstrap" />
-Back-end
+
 <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express" />
-Banco de Dados
+
 <img src="https://skillicons.dev/icons?i=mysql,postgresql,supabase,sqlite" />
-Design & UI/UX
+
 <img src="https://skillicons.dev/icons?i=figma,ps,ai,xd" />
-Tools
+
 <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
-Analytics & SEO
+
 
 Mostrar imagem Mostrar imagem Mostrar imagem
 
