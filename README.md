@@ -53,9 +53,14 @@ Mostrar imagem
 
 </div>
 📊 GitHub Stats
-<div align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alisson-aguiar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/> <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alisson-aguiar&layout=compact&theme=tokyonight&hide_border=true"/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alisson-aguiar&theme=tokyonight&hide_border=true"/> </div>
-🚀 Projetos em Destaque
-🏫 Site Institucional - Centro Educacional ZOE
+<div align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alisson-aguiar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alisson-aguiar&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alisson-aguiar&theme=tokyonight&hide_border=true"/> 
+</div>
+
+## 🚀 Projetos em Destaque
+
+### 🏫 Site Institucional - Centro Educacional ZOE
 
 🔗 Site: https://centroedzoe.com.br/
 
@@ -73,7 +78,7 @@ Stack
 SEO On-page Google Analytics (GA4) Search Console Microsoft Clarity
 
 <!-- Acrescente aqui as tecnologias usadas no site (HTML, CSS, JavaScript...) -->
-🩺 Site Premium para Clínica Médica ("Quiet Luxury")
+### 🩺 Site Premium para Clínica Médica ("Quiet Luxury")
 <!-- Se o site estiver publicado, acrescente: 🔗 **Site:** https://... -->
 
 Site institucional de alto padrão para médica ginecologista e obstetra em Natal/RN, com foco em conversão de pacientes via WhatsApp e Doctoralia.
@@ -92,7 +97,7 @@ Stack
 
 Next.js TypeScript Tailwind CSS v4 GSAP Lenis Embla Carousel
 
-📊 AnalyticsPro SaaS Platform
+### 📊 AnalyticsPro SaaS Platform
 
 🔗 Demo: https://saas-analytics-platform-six.vercel.app
 
@@ -111,7 +116,7 @@ Stack
 
 Next.js TypeScript Supabase Tailwind CSS shadcn/ui Jest
 
-🔍 API Monitoring Platform (PHP 8.2)
+### 🔍 API Monitoring Platform (PHP 8.2)
 
 Sistema completo de monitoramento de APIs e endpoints.
 
@@ -130,7 +135,7 @@ Stack
 
 PHP 8.2 MySQL TailwindCSS Chart.js
 
-📋 TaskFlow
+### 📋 TaskFlow
 
 Sistema completo de gestão de tarefas com dashboard avançado.
 
@@ -149,7 +154,7 @@ Stack
 
 React Node.js Express TypeScript PostgreSQL Socket.IO
 
-🌐 Landing Page - Agência XYZ
+## 🌐 Landing Page - Agência XYZ
 
 Landing page corporativa de alta conversão desenvolvida para campanha de marketing digital.
 
