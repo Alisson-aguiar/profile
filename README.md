@@ -1,218 +1,162 @@
 <div align="center">
 👋 Olá, eu sou Alisson Aguiar
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=Desenvolvedor+Web;Front+End+%26+Full+Stack;React+%7C+Next.js+%7C+Node.js+%7C+PHP;Sites%2C+E-commerce+e+Landing+Pages;Building+Modern+Web+Experiences" alt="Typing SVG" /> <br>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=Desenvolvedor+Full+Stack;Front+End+%7C+Back+End+%7C+UI%2FUX;React+%7C+Next.js+%7C+Node.js+%7C+Python+%7C+PHP;Construindo+Experi%C3%AAncias+Web+e+Solu%C3%A7%C3%B5es+Escal%C3%A1veis" alt="Typing SVG" /> <br>
 
-LinkedIn Portfolio Profile Views GitHub followers
-
+[LinkedIn](https://linkedin.com/in/seu-linkedin) • [Portfolio](https://seu-portfolio.com) • [Email](mailto:seu-email@gmail.com)
 </div>
-🚀 Sobre mim
 
-💻 Desenvolvedor Web | Front End & Full Stack | UI/UX Construo sites institucionais, landing pages, e-commerces e aplicações web, combinando desenvolvimento, tecnologia e experiência do usuário.
+## 🚀 Sobre mim
 
-⚙️ React • Next.js • TypeScript • JavaScript • PHP • Laravel • WordPress • WooCommerce • MySQL • PostgreSQL • APIs
+💻 **Desenvolvedor Full Stack | Front End & Back End | UI/UX**
+Construo desde sites institucionais e e-commerces até APIs robustas, sistemas industriais e plataformas SaaS. Combino desenvolvimento, tecnologia e experiência do usuário para entregar soluções de ponta a ponta.
+
+⚙️ **Front-End:** React • Next.js • TypeScript • JavaScript • Tailwind CSS
+⚙️ **Back-End:** Python • FastAPI • Node.js • PHP • Laravel • APIs REST
+⚙️ **Banco de Dados:** PostgreSQL • MySQL • SQLite • Supabase
+⚙️ **DevOps & Infra:** Docker • GitHub Actions (CI/CD) • Git
 
 ✨ Animações e interações com GSAP, rolagem suave e experiências visuais de alto padrão.
 
-🤖 Utilizo IA como ferramenta de aceleração no desenvolvimento, mantendo análise crítica, revisão de código e validação técnica das soluções.
+🤖 Utilizo IA como ferramenta de aceleração no desenvolvimento, mantendo análise crítica, revisão de código e validação técnica das soluções. Também possuo experiência prática com Visão Computacional (OpenCV) aplicada a sistemas de qualidade.
 
-📈 Foco em performance (Core Web Vitals), responsividade, escalabilidade, SEO e experiência do usuário.
+📈 Foco em performance, responsividade, escalabilidade, SEO, Clean Architecture e experiência do usuário.
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
+
 <div align="start">
 
 <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,bootstrap" />
-
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express" />
-
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,supabase,sqlite" />
-
+<br>
+<img src="https://skillicons.dev/icons?i=py,fastapi,php,laravel,nodejs,express" />
+<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,sqlite" />
+<br>
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vscode,postman" />
+<br>
 <img src="https://skillicons.dev/icons?i=figma,ps,ai,xd" />
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
-
-
-Mostrar imagem Mostrar imagem Mostrar imagem
-
-Animação
-
-Mostrar imagem
-
-</div>
-🎨 Web Design & Criação
-<div align="start">
-
-✔️ Landing Pages de alta conversão
-✔️ Sites institucionais responsivos
-✔️ UI/UX Design no Figma
-✔️ Prototipação interativa
-✔️ Design Systems e Componentização
-✔️ SEO On-page (meta tags, estrutura semântica, dados estruturados, performance)
-✔️ Mobile First e responsividade
-✔️ Microinterações e animações
-✔️ Otimização de taxa de conversão (CRO)
-
-</div>
-📊 GitHub Stats
-<div align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alisson-aguiar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alisson-aguiar&layout=compact&theme=tokyonight&hide_border=true"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alisson-aguiar&theme=tokyonight&hide_border=true"/> 
 </div>
 
 ## 🚀 Projetos em Destaque
 
-### 🏫 Site Institucional - Centro Educacional ZOE
+### 🏭 Mini-MES OEE - Sistema de Manufatura Inteligente (Indústria 4.0)
+🔗 **Repositório:** [github.com/Alisson-aguiar/mini-mes-oee](https://github.com/Alisson-aguiar/mini-mes-oee)
+![CI Pipeline](https://github.com/Alisson-aguiar/mini-mes-oee/actions/workflows/ci.yml/badge.svg)
 
+Sistema de execução de manufatura (MES) focado em Indústria 4.0, que integra telemetria de chão de fábrica via **IoT (MQTT)**, cálculo de indicadores **OEE** em tempo real e inspeção de qualidade automatizada utilizando **Visão Computacional (IA)**.
+
+**Destaques Técnicos:**
+*   API RESTful assíncrona com **FastAPI** e **SQLAlchemy 2.0 (Async)**.
+*   Ingestão de dados IoT em tempo real consumindo tópicos **MQTT** (Eclipse Mosquitto).
+*   Cálculo automatizado dos 3 pilares do OEE: Disponibilidade, Performance e Qualidade.
+*   Módulo de Qualidade com IA usando **OpenCV** para detecção de anomalias/defeitos em imagens.
+*   Arquitetura Limpa (Clean Architecture) com Vertical Slices.
+*   Testes unitários e de integração com **Pytest** (71% de cobertura).
+*   Pipeline de **CI/CD** no GitHub Actions rodando Linter (Ruff) e Testes automaticamente.
+
+**Stack:** Python 3.12 • FastAPI • PostgreSQL • Docker • MQTT • OpenCV • SQLAlchemy • Pytest • GitHub Actions
+
+---
+
+### 🏫 Site Institucional - Centro Educacional ZOE
 🔗 Site: https://centroedzoe.com.br/
 
 Site institucional sob medida para escola de Educação Infantil e Ensino Fundamental I em Natal/RN, pensado para atrair famílias e converter visitantes em contatos pelo WhatsApp.
 
-Destaques
-Site multipágina, com uma página para cada nível de ensino
-Chamadas para ação com mensagem pré-preenchida no WhatsApp
-Integração com Google Analytics (GA4), Google Search Console e Microsoft Clarity
-SEO on-page: meta tags, Open Graph, canonical e imagens otimizadas em WebP
-Banner de consentimento de cookies e Política de Privacidade (LGPD)
-FAQ, galeria de eventos com zoom e layout 100% responsivo
-Stack
+*   Site multipágina, com uma página para cada nível de ensino.
+*   Chamadas para ação com mensagem pré-preenchida no WhatsApp.
+*   Integração com Google Analytics (GA4), Search Console e Microsoft Clarity.
+*   SEO on-page e Banner de consentimento (LGPD).
 
-SEO On-page Google Analytics (GA4) Search Console Microsoft Clarity
+**Stack:** SEO On-page • Google Analytics • Search Console • Microsoft Clarity
 
-<!-- Acrescente aqui as tecnologias usadas no site (HTML, CSS, JavaScript...) -->
+---
+
 ### 🩺 Site Premium para Clínica Médica ("Quiet Luxury")
-<!-- Se o site estiver publicado, acrescente: 🔗 **Site:** https://... -->
+🔗 Site: https://dra-camila-fernandes.vercel.app/
 
-Site institucional de alto padrão para médica ginecologista e obstetra em Natal/RN, com foco em conversão de pacientes via WhatsApp e Doctoralia.
+Site institucional de alto padrão para médica ginecologista e obstetra em Natal/RN, com foco em conversão de pacientes.
 
-🔗 Site: https://centroedzoe.com.br/](https://dra-camila-fernandes.vercel.app/)
+*   Animação cinematográfica em canvas controlada pelo scroll (sequência de frames).
+*   Animações com GSAP ScrollTrigger e rolagem suave com Lenis.
+*   SEO técnico com dados estruturados Schema.org (Physician, MedicalBusiness).
+*   Otimização de Core Web Vitals (LCP e CLS) e LGPD.
 
-Destaques
-Animação cinematográfica em canvas controlada pelo scroll (sequência de frames), com carregamento sob demanda
-Animações com GSAP ScrollTrigger e rolagem suave com Lenis
-Design system próprio (paleta, tipografia e componentes) no estilo "Quiet Luxury"
-SEO técnico com dados estruturados Schema.org (Physician, MedicalBusiness e FAQPage)
-Otimização de Core Web Vitals (LCP e CLS)
-Carrossel de depoimentos, contador animado, FAQ em accordion e menu mobile em tela cheia
-Páginas de Política de Privacidade e de Cookies (LGPD)
-Stack
+**Stack:** Next.js • TypeScript • Tailwind CSS v4 • GSAP • Lenis • Embla Carousel
 
-Next.js TypeScript Tailwind CSS v4 GSAP Lenis Embla Carousel
+---
 
 ### 📊 AnalyticsPro SaaS Platform
-
 🔗 Demo: https://saas-analytics-platform-six.vercel.app
 
 Plataforma SaaS completa de análise de dados desenvolvida para demonstrar arquitetura moderna full-stack.
 
-Principais recursos
-Dashboard interativo
-Upload e análise de arquivos
-Relatórios personalizados
-Gestão de times
-Integrações
-Webhooks
-Notificações em tempo real
-Testes automatizados
-Stack
+*   Dashboard interativo, upload e análise de arquivos, relatórios personalizados.
+*   Gestão de times, integrações, webhooks e notificações em tempo real.
+*   Testes automatizados.
 
-Next.js TypeScript Supabase Tailwind CSS shadcn/ui Jest
+**Stack:** Next.js • TypeScript • Supabase • Tailwind CSS • shadcn/ui • Jest
+
+---
 
 ### 🔍 API Monitoring Platform (PHP 8.2)
-
 Sistema completo de monitoramento de APIs e endpoints.
 
-Funcionalidades
-Verificação automática via cron
-Dashboard em tempo real
-Status UP / DOWN / TIMEOUT
-Logs completos
-Histórico de verificações
-Relatórios gráficos
-Alertas por Email
-Alertas por Slack
-CRUD de endpoints
-Backup persistente
-Stack
+*   Verificação automática via cron, Dashboard em tempo real, Logs completos.
+*   Alertas por Email e Slack, CRUD de endpoints, Backup persistente.
 
-PHP 8.2 MySQL TailwindCSS Chart.js
+**Stack:** PHP 8.2 • MySQL • TailwindCSS • Chart.js
+
+---
 
 ### 📋 TaskFlow
-
 Sistema completo de gestão de tarefas com dashboard avançado.
 
-Funcionalidades
-JWT Authentication
-Google OAuth
-GitHub OAuth
-Kanban
-Calendário
-Dashboard analítico
-Exportação PDF / Excel / CSV
-Socket.IO
-Dark / Light Mode
-Compartilhamento de tarefas
-Stack
+*   JWT Authentication, Google/GitHub OAuth, Kanban, Calendário, Socket.IO.
+*   Exportação PDF / Excel / CSV, Dark/Light Mode.
 
-React Node.js Express TypeScript PostgreSQL Socket.IO
+**Stack:** React • Node.js • Express • TypeScript • PostgreSQL • Socket.IO
 
-## 🌐 Landing Page - Agência XYZ
-
-Landing page corporativa de alta conversão desenvolvida para campanha de marketing digital.
-
-Destaques
-SEO otimizado (performance 95+ no Lighthouse)
-Design responsivo mobile-first
-Formulários integrados com CRM
-Animações suaves
-Botões de call-to-action estratégicos
-Analytics e tracking de conversão
-Stack
-
-HTML5 CSS3 JavaScript Figma SEO On-page
-
-🎨 UI/UX & Design - Portfólio de Cases
+## 🎨 UI/UX & Design - Portfólio de Cases
 <div align="start">
 
 ✔️ Prototipação e wireframes no Figma
 ✔️ Design responsivo Mobile First
-✔️ Componentização de interfaces
-✔️ Design Systems
+✔️ Design Systems e Componentização
 ✔️ UX focado em conversão e usabilidade
 ✔️ Acessibilidade (WCAG)
-✔️ Microinterações
-✔️ Criação de identidade visual
-✔️ SEO estratégico (palavras-chave, meta tags, estrutura de URL)
+✔️ SEO estratégico e Core Web Vitals
 
 </div>
-<details> <summary>📌 Atualmente focado em</summary>
-Desenvolvimento Front End & Full Stack
-React / Next.js
-Animações com GSAP e experiências interativas
-PHP / Laravel
-UI/UX com Figma
-Web Design e Landing Pages
-SEO, Analytics e Performance Web (Core Web Vitals)
-SaaS Platforms
-APIs REST
-Arquitetura moderna
-</details>
-<details> <summary>🏆 Diferenciais</summary>
-Desenvolvimento Front End & Full Stack + Web Designer
-Forte visão de UI/UX e design
-Experiência com criação de landing pages e sites institucionais de alta conversão
-SEO técnico e estratégico, com Analytics (GA4), Search Console e Clarity
-Otimização de Core Web Vitals
-Experiência com SaaS
-Integração com APIs
-Versionamento com Git/GitHub
-Clean Code
-Design Responsivo
-</details>
-📫 Vamos nos conectar
-<div align="center">
 
-LinkedIn
-
+## 📊 GitHub Stats
+<div align="center"> 
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alisson-aguiar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alisson-aguiar&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alisson-aguiar&theme=tokyonight&hide_border=true"/> 
 </div>
+
+<details> 
+  <summary>📌 Atualmente focado em</summary>
+  Desenvolvimento Full Stack (Front & Back End)
+  Arquitetura de Software (Clean Architecture)
+  Python, FastAPI e Bancos Relacionais
+  Integração de Sistemas (IoT, MQTT, APIs REST)
+  Inteligência Artificial aplicada (Visão Computacional)
+  UI/UX com Figma e Web Design de Alta Conversão
+  DevOps (Docker, CI/CD com GitHub Actions)
+</details>
+
+<details> 
+  <summary>🏆 Diferenciais</summary>
+  Visão de ponta a ponta (Front-End + Back-End + UI/UX)
+  Experiência com sistemas críticos (Indústria 4.0, Monitoramento, SaaS)
+  Cultura de testes automatizados e CI/CD
+  SEO técnico e Otimização de Core Web Vitals
+  Clean Code e Design Patterns
+  Design Responsivo e Acessibilidade
+</details>
+
 <div align="center">
-💡 Construindo experiências digitais com código + design + estratégia
+💡 Construindo soluções digitais robustas com código + design + estratégia
 </div>
