@@ -2,7 +2,7 @@
 👋 Olá, eu sou Alisson Aguiar
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=Desenvolvedor+Full+Stack;Front+End+%7C+Back+End+%7C+UI%2FUX;React+%7C+Next.js+%7C+Node.js+%7C+Python+%7C+PHP;Construindo+Experi%C3%AAncias+Web+e+Solu%C3%A7%C3%B5es+Escal%C3%A1veis" alt="Typing SVG" /> <br>
 
-[LinkedIn](https://linkedin.com/in/seu-linkedin) • [Portfolio](https://seu-portfolio.com) • [Email](mailto:seu-email@gmail.com)
+[LinkedIn](https://linkedin.com/in/alisson-aguiars2k/) • [Portfolio](https://portfolio-pessoal-eight-woad.vercel.app/) • [Email](mailto:alissonaguiars2k10@gmail.com)
 </div>
 
 ## 🚀 Sobre mim
